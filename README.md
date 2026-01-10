@@ -1,3 +1,6 @@
+IMPORTANT: This is not my theoretical work, just an implementation of this work: https://arxiv.org/abs/2206.06736 (The contributions such as tomography to states with different kind of noise and the characterization of the model is well detailed in the document)
+
+
 This repository implements a paper about neural network approach to quantum state tomography: a model learns to reconstruct a density matrix rho from measurement outcome statistics generated from a fixed POVM (Square-Root Measurement / SRM).
 The whole purpose was to characterize the model.
 
@@ -19,4 +22,3 @@ The pipeline includes: fixed POVM generation, synthetic dataset generation (Hilb
 ## Quickstart
 1) Create folders and run everything (POVM + data + training + evaluation):
 python run_pipeline.py
-IMPORTANT: This is not my theoretical work, just an implementation of this work: https://arxiv.org/abs/2206.06736
